@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "pass": "MP02",
+  "kind": "audio",
+  "source": {
+    "repository": "jacobabrahammartin/JamOS-XR",
+    "tree": "819febccc3097e4b3f9130a0b28f5addb7486ec3",
+    "ref": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6"
+  },
+  "entries": [
+    {
+      "id": "boot-music",
+      "kind": "audio",
+      "title": "System Boot Sequence",
+      "scope": "web",
+      "revision": "64944aac0b3edd495f89d9975b6fe21036a7acc8",
+      "duration": 144.8,
+      "localPath": "audio/boot-music.mp3",
+      "sourceBlob": "64944aac0b3edd495f89d9975b6fe21036a7acc8",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/boot-music/64944aac0b3edd495f89d9975b6fe21036a7acc8/track.mp3",
+          "bytes": 2216316,
+          "sha256": "c906b60b5b1015686da81ecb33327c0a830003dbae2ebd9832234631ffe515be"
+        }
+      ]
+    },
+    {
+      "id": "boot-tone",
+      "kind": "audio",
+      "title": "Deep Void Ambience (boot tone)",
+      "scope": "web",
+      "revision": "c4f719119ae7ea0c4e6c313564249826a28f2073",
+      "duration": 6.711,
+      "localPath": "audio/boot-tone.mp3",
+      "sourceBlob": "c4f719119ae7ea0c4e6c313564249826a28f2073",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/boot-tone/c4f719119ae7ea0c4e6c313564249826a28f2073/track.mp3",
+          "bytes": 108388,
+          "sha256": "2c07e5d0016aedd83720fe6808c5d38af5464138747a5205893d28f1f1267320"
+        }
+      ],
+      "preserveLocal": true
+    },
+    {
+      "id": "cyber-spacebar",
+      "kind": "audio",
+      "title": "Cyberspace Bar",
+      "scope": "web",
+      "revision": "fe77fe8b1b3149e7f51220d419340351d252c9ad",
+      "duration": 260.458,
+      "localPath": "audio/cyber-spacebar.mp3",
+      "sourceBlob": "fe77fe8b1b3149e7f51220d419340351d252c9ad",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/cyber-spacebar/fe77fe8b1b3149e7f51220d419340351d252c9ad/track.mp3",
+          "bytes": 6252597,
+          "sha256": "7d6beaba5d9f2eef396e685b6899021cc507a96b657ef183407cb69919782877"
+        }
+      ]
+    },
+    {
+      "id": "desert-of-lost-data",
+      "kind": "audio",
+      "title": "Desert Of Lost Data",
+      "scope": "shared",
+      "revision": "c9f3b4266e292d97c0fe7cbad2d46d416488f992",
+      "duration": 390.281,
+      "localPath": "audio/desert-of-lost-data.mp3",
+      "sourceBlob": "c9f3b4266e292d97c0fe7cbad2d46d416488f992",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/desert-of-lost-data/c9f3b4266e292d97c0fe7cbad2d46d416488f992/track.mp3",
+          "bytes": 9368483,
+          "sha256": "7a961bb2ce9c078e5da0fbd6990db79bad850bed92f8b135e4681af527fa2d5b"
+        }
+      ]
+    },
+    {
+      "id": "emerging-creation",
+      "kind": "audio",
+      "title": "Emerging Creation",
+      "scope": "shared",
+      "revision": "76185a5f25c0e4ed54dcfe07bef7b703ba3f21e2",
+      "duration": 529.647,
+      "localPath": "audio/emerging-creation.mp3",
+      "sourceBlob": "76185a5f25c0e4ed54dcfe07bef7b703ba3f21e2",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/emerging-creation/76185a5f25c0e4ed54dcfe07bef7b703ba3f21e2/track.mp3",
+          "bytes": 12713201,
+          "sha256": "60e51322b9657f13acbdc62d631d71a2ec3c39901b9921ed357f1c9f53ed6928"
+        }
+      ]
+    },
+    {
+      "id": "gognopedie1",
+      "kind": "audio",
+      "title": "Gognopedie1",
+      "scope": "shared",
+      "revision": "ec9e046c9cbf78ba15e72414c2dd14d20968479b",
+      "duration": 170.077,
+      "localPath": "audio/gognopedie1.mp3",
+      "sourceBlob": "ec9e046c9cbf78ba15e72414c2dd14d20968479b",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/gognopedie1/ec9e046c9cbf78ba15e72414c2dd14d20968479b/track.mp3",
+          "bytes": 4083309,
+          "sha256": "8e8f5681e85610c53aef7cc6ea9c9bdc9aafbcb7ee20adc21c569959c1ee14e0"
+        }
+      ]
+    },
+    {
+      "id": "heaven-drive",
+      "kind": "audio",
+      "title": "Heaven Drive",
+      "scope": "shared",
+      "revision": "e096a0492793c1b9722f53133c7d9dbe197c1aff",
+      "duration": 116.1,
+      "localPath": "audio/heaven-drive.mp3",
+      "sourceBlob": "e096a0492793c1b9722f53133c7d9dbe197c1aff",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/heaven-drive/e096a0492793c1b9722f53133c7d9dbe197c1aff/track.mp3",
+          "bytes": 1924449,
+          "sha256": "5292f9d5f69664e923a0bcc287cf8f71b1221f57d68d7c24405b3dd885b1b481"
+        }
+      ]
+    },
+    {
+      "id": "jump-button",
+      "kind": "audio",
+      "title": "Jump Button",
+      "scope": "web",
+      "revision": "f63dcfa43783425e04ab810bdd3c3466bdb8e5ce",
+      "duration": 176.193,
+      "localPath": "audio/jump-button.mp3",
+      "sourceBlob": "f63dcfa43783425e04ab810bdd3c3466bdb8e5ce",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/jump-button/f63dcfa43783425e04ab810bdd3c3466bdb8e5ce/track.mp3",
+          "bytes": 4230189,
+          "sha256": "6cda34093e3aeaec76058a30cc5902310db404b7bc61c4f87fd74cb30c248772"
+        }
+      ]
+    },
+    {
+      "id": "landing-home",
+      "kind": "audio",
+      "title": "Landing Home",
+      "scope": "web",
+      "revision": "814863e586b5193899d426adfd796ae5d2d5ff66",
+      "duration": 272.115,
+      "localPath": "audio/landing-home.mp3",
+      "sourceBlob": "814863e586b5193899d426adfd796ae5d2d5ff66",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/landing-home/814863e586b5193899d426adfd796ae5d2d5ff66/track.mp3",
+          "bytes": 6532212,
+          "sha256": "db2ba8424b471271338dd8d71d50ae7dde94cf79c45f9cdc1ee7c3ea418f5bd5"
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "kind": "audio",
+      "title": "Start",
+      "scope": "shared",
+      "revision": "d9a104ed0888db8617c32b969cc14e685acff79a",
+      "duration": 78.855,
+      "localPath": "audio/start.mp3",
+      "sourceBlob": "d9a104ed0888db8617c32b969cc14e685acff79a",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/start/d9a104ed0888db8617c32b969cc14e685acff79a/track.mp3",
+          "bytes": 1452206,
+          "sha256": "14d4b0feb15e3ecc2f0f2705a77540f49ee5f70ca3169696e6b6d5b9af2c6e8b"
+        }
+      ]
+    },
+    {
+      "id": "takeaguess",
+      "kind": "audio",
+      "title": "Takeaguess",
+      "scope": "shared",
+      "revision": "1b3d3275c6f65387ba94302111b02caf7f84fb53",
+      "duration": 192.331,
+      "localPath": "audio/takeaguess.mp3",
+      "sourceBlob": "1b3d3275c6f65387ba94302111b02caf7f84fb53",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/takeaguess/1b3d3275c6f65387ba94302111b02caf7f84fb53/track.mp3",
+          "bytes": 3060815,
+          "sha256": "2f31bdb68a6ce170e1fb7a74fb9d78b3061acb4c8fa419ddc163a5960d5db27e"
+        }
+      ]
+    },
+    {
+      "id": "void-droid",
+      "kind": "audio",
+      "title": "Void Droid",
+      "scope": "shared",
+      "revision": "a1959d8c266b0fcbac1d2772297d45557b5db184",
+      "duration": 289.502,
+      "localPath": "audio/void-droid.mp3",
+      "sourceBlob": "a1959d8c266b0fcbac1d2772297d45557b5db184",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/void-droid/a1959d8c266b0fcbac1d2772297d45557b5db184/track.mp3",
+          "bytes": 11583359,
+          "sha256": "200530ab766ed6729a02a376006865dc903d3b2d9d19e5f8c1565e9bc25d0baf"
+        }
+      ]
+    },
+    {
+      "id": "tetris-gateway-background",
+      "kind": "audio",
+      "title": "Tetris Gateway Background",
+      "scope": "xr",
+      "revision": "f127c9032cd648b6183703ff3666ce21d5091ae7",
+      "duration": 3690.905,
+      "localPath": "src/xr/gateway/runtime-assets/audio/tetris-gateway-background.mp3",
+      "sourceBlob": "f127c9032cd648b6183703ff3666ce21d5091ae7",
+      "sourceRef": "c6f6e0935a47897e1d1e922f9f49aae0bd52a4a6",
+      "sources": [
+        {
+          "format": "mp3",
+          "target": "audio",
+          "path": "streams/audio/tetris-gateway-background/f127c9032cd648b6183703ff3666ce21d5091ae7/track.mp3",
+          "bytes": 88583451,
+          "sha256": "67bf2f3f278c5608f8afb2493a0f1a64c4bbe258cfb17030560ed008c140feb0"
+        }
+      ]
+    }
+  ]
+}
